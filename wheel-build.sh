@@ -20,7 +20,7 @@ fi
 if test "$(uname)" = Darwin; then
     export MACOSX_DEPLOYMENT_TARGET=11.0
     export CIBW_ENABLE=pypy
-    export CIBW_BUILD='pp311-*'
+    export CIBW_BUILD='pp312-*'
     SOURCE="$PWD/$SOURCE"
     WORKDIR="$PWD/$WORKDIR"
     DESTDIR="$PWD/$DESTDIR"

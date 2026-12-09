@@ -1,5 +1,5 @@
 [tool.cibuildwheel]
-build = "cp314-*"
+build = "cp315-*"
 archs = "native"
 skip = "*musllinux*"
 build-frontend = "build[uv]"
