@@ -157,7 +157,7 @@ jobs:
       working-directory: package/source
 
     - id: build
-      uses: pypa/cibuildwheel@v4.3.5
+      uses: pypa/cibuildwheel@v4.4.0
       timeout-minutes: 60
       with:
         extras: uv
