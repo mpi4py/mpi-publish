@@ -81,10 +81,10 @@ jobs:
         # setup build matrix # "
         keys = ("os", "arch", "runner")
         rows = [
-            ("Linux", "aarch64", "ubuntu-24.04-arm"),
-            ("Linux", "x86_64",  "ubuntu-24.04"),
-            ("macOS", "arm64",   "macos-15"),
-            ("macOS", "x86_64",  "macos-15-intel"),
+            ("Linux", "aarch64", "ubuntu-26.04-arm"),
+            ("Linux", "x86_64",  "ubuntu-26.04"),
+            ("macOS", "arm64",   "macos-26"),
+            ("macOS", "x86_64",  "macos-26-intel"),
         ]
         os, _, arch = "${{ inputs.os-arch }}".partition("-")
         if os not in ("", "*", "all"):
