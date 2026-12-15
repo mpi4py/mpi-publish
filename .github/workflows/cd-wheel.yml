@@ -130,12 +130,19 @@ jobs:
         sudo ln -s $gfortran gfortran
         # unlink libevent
         brew unlink libevent || true
-        # install autotools
-        command -v autoconf || brew install autoconf
-        command -v automake || brew install automake
-        command -v libtool  || brew install libtool
-        # install uv
-        brew install uv
+        # install build tools
+        case "$(uname -m)" in
+          arm64)
+            command -v autoconf || brew install autoconf
+            command -v automake || brew install automake
+            command -v libtool  || brew install libtool
+            brew install uv
+            ;;
+          x86_64)
+            curl -LsSf https://astral.sh/uv/install.sh | \
+            sudo env UV_UNMANAGED_INSTALL="/usr/local" sh
+            ;;
+        esac
 
     - id: setup-python
       uses: actions/setup-python@v7
